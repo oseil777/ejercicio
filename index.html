@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio de Alerta</title>
+</head>
+<body>
+
+    <h2>Verificador de Números</h2>
+    
+    <p>Introduce un número para verificar si es distinto de 10:</p>
+    
+    <input type="number" id="miNumero" placeholder="Escribe un número">
+    
+    <button onclick="verificarNumero()">Verificar</button>
+
+    <script>
+        function verificarNumero() {
+         
+            const numero = parseFloat(document.getElementById('miNumero').value);
+
+         
+            if (isNaN(numero)) {
+                alert("Por favor, ingresa un número válido.");
+                return;
+            }
+
+         
+            if (numero > 10 || numero < 10) {
+                alert("¡Alerta! El número " + numero + " es mayor o menor que 10.");
+            } else {
+                console.log("El número es exactamente 10. No hay alerta.");
+            }
+        }
+    </script>
+
+</body>
+</html>
